@@ -72,7 +72,7 @@ def baixar_pinterest(url: str, nome_arquivo: str = "video_pinterest.mp4", headle
     print("[Pinterest] Finalizado!\n")
 
 # Baixar vídeo do YouTube
-#baixar_youtube("https://www.youtube.com/watch?v=HqFVdz9GpwE&list=RDHqFVdz9GpwE&start_radio=1", "me, mylself and i.mp4")
+baixar_youtube("https://www.youtube.com/watch?v=zZw62G3r8MY", "Elder Rasband.mp4")
 
 
 # Baixar reel/post do Instagram
